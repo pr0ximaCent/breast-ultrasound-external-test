@@ -1,0 +1,20 @@
+      model hospital   auc  auc_low  auc_high  sensitivity  specificity  calibration_error_raw  calibration_error
+   logistic    first 0.933    0.918     0.949        0.951        0.715                  0.025              0.026
+   logistic   second 0.973    0.959     0.986        0.990        0.499                  0.108              0.108
+     forest    first 0.926    0.909     0.941        0.951        0.676                  0.018              0.012
+     forest   second 0.984    0.972     0.994        0.990        0.456                  0.153              0.138
+forest_oval    first 0.867    0.844     0.889        0.951        0.471                  0.028              0.020
+forest_oval   second 0.828    0.792     0.862        0.981        0.233                  0.072              0.068
+    network    first 0.916    0.900     0.933        0.951        0.593                  0.075              0.015
+    network   second 0.915    0.888     0.940        0.961        0.482                  0.089              0.038
+    average    first 0.924    0.907     0.940        0.951        0.618                  0.029              0.017
+    average   second 0.917    0.890     0.941        0.961        0.460                  0.066              0.051
+
+           device  images  cancers  logistic  forest  forest_oval  network  average
+       GE Logiq 5     809      243     0.959   0.951        0.906    0.942    0.951
+       GE Logiq 7     902      285     0.906   0.899        0.846    0.896    0.903
+Toshiba Aplio 300     139       68     0.944   0.935        0.848    0.862    0.887
+        U-Systems      25       11     1.000   1.000        0.909    0.961    0.968
+radiologist, BI-RADS 3 or higher: sensitivity 0.984, specificity 0.435
+radiologist, BI-RADS 4 or higher: sensitivity 0.932, specificity 0.776
+radiologist, BI-RADS 5 or higher: sensitivity 0.252, specificity 0.997

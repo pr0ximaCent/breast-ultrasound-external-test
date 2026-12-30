@@ -1,0 +1,5 @@
+device,images,cancers,logistic,forest,forest_oval,network,average
+GE Logiq 5,809,243,0.9590,0.9510,0.9056,0.9425,0.9507
+GE Logiq 7,902,285,0.9063,0.8987,0.8463,0.8963,0.9025
+Toshiba Aplio 300,139,68,0.9445,0.9354,0.8476,0.8623,0.8867
+U-Systems,25,11,1.0000,1.0000,0.9091,0.9610,0.9675

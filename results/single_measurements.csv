@@ -1,0 +1,14 @@
+measurement,first,second
+taller than wide,0.7833,0.7083
+roundness,0.7707,0.8565
+solidity,0.8495,0.9877
+elongation,0.7541,0.6473
+border roughness,0.8967,0.9877
+border sharpness,0.7634,0.8461
+brightness vs surroundings,0.5877,0.6206
+contrast inside,0.5186,0.5604
+contrast around,0.6091,0.4053
+shadow behind,0.6127,0.7558
+texture contrast,0.6573,0.7414
+texture evenness,0.5726,0.6530
+texture correlation,0.7221,0.7346
